@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основная палитра -->
+    <color name="colorPrimary">#E53935</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+
+    <!-- Небо (светлая тема, голубое с желтоватым оттенком сверху) -->
+    <color name="skyTop">#FFF9C4</color>       <!-- желтоватый сверху -->
+    <color name="skyBottom">#B3E5FC</color>    <!-- голубой снизу -->
+
+    <!-- Дома и земля -->
+    <color name="houseColor">#9E9E9E</color>   <!-- серые дома -->
+    <color name="houseStroke">#616161</color>  <!-- обводка домов -->
+    <color name="groundColor">#8D6E63</color>  <!-- коричневая земля -->
+    <color name="groundStroke">#5D4037</color>
+
+    <!-- Самолёт -->
+    <color name="planeColor">#E53935</color>
+
+    <!-- Текст и кнопки -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Оверлей Game Over -->
+    <color name="overlayBg">#CC000000</color>  <!-- полупрозрачный чёрный -->
+    <color name="overlayPanel">#FFFFFF</color>
+    <color name="recordGold">#FFB300</color>
+
+    <!-- Статус-бар -->
+    <color name="statusBarDefault">#3F51B5</color>
+</resources>

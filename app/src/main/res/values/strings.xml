@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fly Jumper</string>
+
+    <!-- Стартовый экран -->
+    <string name="title_game">FLY JUMPER</string>
+    <string name="record_label">РЕКОРД: %1$d</string>
+    <string name="tap_to_start">НАЖМИ, ЧТОБЫ НАЧАТЬ</string>
+    <string name="btn_about">ОБ АВТОРЕ</string>
+
+    <!-- Игра -->
+    <string name="score_label">СЧЁТ: %1$d</string>
+
+    <!-- Game Over -->
+    <string name="game_over_title">КРУШЕНИЕ!</string>
+    <string name="your_score">ВАШ СЧЁТ: %1$d</string>
+    <string name="your_record">РЕКОРД: %1$d</string>
+    <string name="new_record">НОВЫЙ РЕКОРД!</string>
+    <string name="btn_play_again">ИГРАТЬ СНОВА</string>
+    <string name="btn_go_home">В МЕНЮ</string>
+
+    <!-- Экран автора -->
+    <string name="author_title">Об авторе</string>
+    <string name="author_text">Индивидуальный проект на тему «Fly Jumper» по дисциплине «МДК.01.03. Разработка мобильных приложений».\n\nПроект подготовил студент Бурдаков Андрей группы 406-ИС-23.\n\nРуководитель проекта: Кусков Ф.В.</string>
+    <string name="btn_back">В МЕНЮ</string>
+
+    <!-- Описания контента -->
+    <string name="cd_info">Информация об авторе</string>
+    <string name="cd_plane">Самолёт</string>
+    <string name="cd_avatar">Аватар студента</string>
+
+    <!-- SharedPreferences -->
+    <string name="prefs_name">fly_jumper_prefs</string>
+    <string name="prefs_record_key">best_score</string>
+</resources>
